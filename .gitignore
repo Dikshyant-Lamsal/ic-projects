@@ -1,0 +1,13 @@
+# dfx
+.dfx/
+.ic-assets.json5
+
+# node
+node_modules/
+
+# env
+.env
+
+# logs
+*.log
+
